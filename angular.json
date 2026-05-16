@@ -25,7 +25,9 @@
               "src/assets"
             ],
             "styles": [
-              "src/styles.css"
+              "@angular/material/prebuilt-themes/indigo-pink.css",
+              "src/styles.css",
+              "node_modules/bootstrap/dist/css/bootstrap.min.css"
             ],
             "scripts": []
           },
@@ -86,13 +88,17 @@
               "src/favicon.ico",
               "src/assets"
             ],
+           
+            "scripts": [],
             "styles": [
-              "src/styles.css"
-            ],
-            "scripts": []
+              "@angular/material/prebuilt-themes/indigo-pink.css"
+            ]
           }
         }
       }
     }
+  },
+  "cli": {
+    "analytics": "cefad7ad-39fc-4788-8428-63820dc203c9"
   }
 }
